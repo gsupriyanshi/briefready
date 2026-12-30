@@ -82,6 +82,13 @@ Claude (Anthropic) wrote the first version of the front end and backend from our
 `api/extract.js` and `api/reply.js` run as Vercel Functions and call Google's Gemini API. `server/` holds
 the checks, the AI instructions and the output tidying. Setup steps are in [BACKEND_SETUP.md](BACKEND_SETUP.md).
 
+## Live demo
+
+https://briefready-psi-navy.vercel.app
+
+This runs with the Gemini backend. Use made-up messages only: on the free tier,
+Google may use the text and reviewers may read it.
+
 ## Supriyanshi G: backend and AI
 
 - Co-wrote the Round 1 plan (problem, workflow and architecture)
@@ -91,3 +98,5 @@ the checks, the AI instructions and the output tidying. Setup steps are in [BACK
 - Set up the environment variable template and `.gitignore`
 - Documented the backend in the README.
 -  Set up the Gemini API key and deployed the backend on Vercel
+- Deployed a live demo with the Gemini backend from my own Vercel account
+- Tested the live demo with a made-up client message and reply
